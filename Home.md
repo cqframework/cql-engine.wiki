@@ -8,7 +8,7 @@ This project builds on that tooling to provide an open source Java-based evaluat
  - [SNAPSHOT repository](https://oss.sonatype.org/content/repositories/snapshots/org/opencds/cqf/)
  - [1.0-SNAPSHOT](https://github.com/DBCG/cql_engine/wiki/1.0-SNAPSHOT-Release)
  - [1.1.0-SNAPSHOT](https://github.com/DBCG/cql_engine/wiki/1.1.0-SNAPSHOT-Release)
- - 1.1.1-SNAPSHOT
+ - [1.1.1-SNAPSHOT](https://github.com/DBCG/cql_engine/wiki/1.1.1-SNAPSHOT-Release)
  - 1.2.0-SNAPSHOT
 
 ###Current Developments:
