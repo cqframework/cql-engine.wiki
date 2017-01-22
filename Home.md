@@ -4,6 +4,13 @@ The HL7 Clinical Quality Language specification is designed to enable accurate a
 The specification includes informative open source tooling that can be used to verify the semantics of CQL libraries; to produce the sharable format, Expression Logical Model (ELM), of those libraries; and to evaluate the resulting libraries using a prototypical JavaScript-based ELM interpreter.
 
 This project builds on that tooling to provide an open source Java-based evaluation engine capable of evaluating the result of any CQL expression.
+###Current Releases:
+ - [SNAPSHOT repository](https://oss.sonatype.org/content/repositories/snapshots/org/opencds/cqf/)
+ - [1.0-SNAPSHOT](https://github.com/DBCG/cql_engine/wiki/1.0-SNAPSHOT-Release)
+ - 1.1.0-SNAPSHOT
+ - 1.1.1-SNAPSHOT
+ - 1.2.0-SNAPSHOT
+
 ###Current Developments:
 - [JPA Server Implementation](https://github.com/DBCG/cql_engine/wiki/JPA-Server-Implementation)
 - FHIRPath Implementation
