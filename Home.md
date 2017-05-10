@@ -9,7 +9,7 @@ This project builds on that tooling to provide an open source Java-based evaluat
  - [1.0-SNAPSHOT](https://github.com/DBCG/cql_engine/wiki/1.0-SNAPSHOT-Release)
  - [1.1.0-SNAPSHOT](https://github.com/DBCG/cql_engine/wiki/1.1.0-SNAPSHOT-Release)
  - [1.1.1.03-SNAPSHOT](https://github.com/DBCG/cql_engine/wiki/1.1.1-SNAPSHOT-Release)
- - [1.2.10-SNAPSHOT](https://github.com/DBCG/cql_engine/wiki/1.2.0-SNAPSHOT-Release)
+ - [1.2.12-SNAPSHOT](https://github.com/DBCG/cql_engine/wiki/1.2.0-SNAPSHOT-Release)
 
 ### Current Developments:
 - [JPA Server Implementation](https://github.com/DBCG/cql_engine/wiki/JPA-Server-Implementation)
