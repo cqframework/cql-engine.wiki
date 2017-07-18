@@ -1,6 +1,6 @@
 This page is provided as a resource to help build the cql-engine project. Additionally, this page will provide steps for importing your project into IntelliJ (sorry Eclipse users, you're on you own =) ).
 
-# Steps for building the project:
+# Steps for building the project
 1. Clone the repository somewhere in your file system:
 `$ git clone https://github.com/DBCG/cql_engine.git`
 2. Move to root directory of project:
@@ -15,7 +15,7 @@ If the build is successful, you will see something like the following:
 
 Please post any problems you have building the project [here](https://github.com/DBCG/cql_engine/issues/new).
 
-# Importing the project into IntelliJ:
+# Importing the project into IntelliJ
 
 1. Complete the Steps for building this project above.
 
