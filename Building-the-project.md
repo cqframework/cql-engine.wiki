@@ -10,7 +10,7 @@ This page is provided as a resource to help build the cql-engine project. Additi
 OR
 `$ gradlew build` (if you don't have Gradle installed)
 
-If the build is successful, you will see the following:
+If the build is successful, you will see something like the following:
 ![Successful Build](https://raw.githubusercontent.com/DBCG/cql_engine/master/cql-engine/src/main/resources/img/build-console.png)
 
 Please post any problems you have building the project [here](https://github.com/DBCG/cql_engine/issues/new).
@@ -19,7 +19,7 @@ Please post any problems you have building the project [here](https://github.com
 
 1. Complete the Steps for building this project above.
 
-2. Open IntelliJ (this example uses IntelliJ IDEA 15 Community Edition)
+2. Open IntelliJ (this example uses IntelliJ IDEA 15.0.1 Community Edition)
 
     ![IntelliJ Welcome Screen](https://raw.githubusercontent.com/DBCG/cql_engine/master/cql-engine/src/main/resources/img/intellij-home.png)
 
