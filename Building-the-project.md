@@ -48,3 +48,5 @@ Please post any problems you have building the project [here](https://github.com
 9. The project should now be imported! Have fun!
 
     ![Imported Project](https://raw.githubusercontent.com/DBCG/cql_engine/master/cql-engine/src/main/resources/img/intellij-cql-engine-project.png)
+
+**Note**: For some reason, sometimes IntelliJ doesn't load the SDK, which causes errors. Pressing f4, selecting "Apply" and "OK" will usually resolve this issue.
