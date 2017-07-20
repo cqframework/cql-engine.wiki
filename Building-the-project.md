@@ -2,13 +2,20 @@ This page is provided as a resource to help build the cql-engine project. Additi
 
 # Steps for building the project
 1. Clone the repository somewhere in your file system:
-`$ git clone https://github.com/DBCG/cql_engine.git`
+
+   `$ git clone https://github.com/DBCG/cql_engine.git`
+
 2. Move to root directory of project:
-`$ cd cql_engine`
+
+   `$ cd cql_engine`
+
 3. Build the project:
-`$ gradle build` (if you have Gradle installed on your system)
-OR
-`$ gradlew build` (if you don't have Gradle installed)
+
+   `$ gradle build` (if you have Gradle installed on your system)
+
+   OR
+
+   `$ gradlew build` (if you don't have Gradle installed)
 
 If the build is successful, you will see something like the following:
 ![Successful Build](https://raw.githubusercontent.com/DBCG/cql_engine/master/cql-engine/src/main/resources/img/build-console.png)
@@ -49,4 +56,4 @@ Please post any problems you have building the project [here](https://github.com
 
     ![Imported Project](https://raw.githubusercontent.com/DBCG/cql_engine/master/cql-engine/src/main/resources/img/intellij-cql-engine-project.png)
 
-**Note**: For some reason, sometimes IntelliJ doesn't load the SDK, which causes errors. Pressing f4, selecting "Apply" and "OK" will usually resolve this issue.
+**Note**: For some reason, sometimes IntelliJ doesn't load the SDK, which causes errors. Navigate to File > Project Structure, select "Apply" and "OK" should resolve this issue.
