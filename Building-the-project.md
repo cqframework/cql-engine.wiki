@@ -25,30 +25,34 @@ Please post any problems you have building the project [here](https://github.com
 
 2. Open IntelliJ - this example uses IntelliJ IDEA 2017.2.2 Ultimate Edition (if you have the community version, that is fine)
 
-    ![IntelliJ Welcome Screen](https://raw.githubusercontent.com/DBCG/cql_engine/master/cql-engine/src/main/resources/img/intellij-home.png)
-
 3. Select "Import Project" in the Welcome screen.
 
     ![Import](https://raw.githubusercontent.com/DBCG/cql_engine/master/cql-engine/src/main/resources/img/intellij-import-select.png)
 
 4. In the "Select File or Directory to Import" dialog box, navigate to where you cloned the cql-engine repository and select "OK".
 
-    ![Select File](https://raw.githubusercontent.com/DBCG/cql_engine/master/cql-engine/src/main/resources/img/intellij-import-dialog.png)
+5. In the "Import Project" dialog box select the "Import project from external model" radio button and select "Maven". Select "Next".
 
-5. In the "Import Project" dialog box select the "Import project from external model" radio button and select "Gradle". Hit "Next".
+    ![Maven Model Import](https://raw.githubusercontent.com/DBCG/cql_engine/master/cql-engine/src/main/resources/img/intellij-import-maven.png)
 
-    ![Gradle Model Import](https://raw.githubusercontent.com/DBCG/cql_engine/master/cql-engine/src/main/resources/img/intellij-import-gradle.png)
+6. Configure your Maven build. Select "Next".
 
-6. Hit "Finish".
+    ![Maven Configuration](https://raw.githubusercontent.com/DBCG/cql_engine/master/cql-engine/src/main/resources/img/intellij-configure-maven.png)
 
-    ![Import Finish](https://raw.githubusercontent.com/DBCG/cql_engine/master/cql-engine/src/main/resources/img/intellij-import-gradle-finish.png)
+7. Select Maven project to import. Select "Next".
 
-7. IntelliJ will now build the cql_engine project info.
+    ![Maven Project Import](https://raw.githubusercontent.com/DBCG/cql_engine/master/cql-engine/src/main/resources/img/intellij-project-to-import-maven.png)
 
-8. In the "Gradle Project Data to Import" dialog box, select all three modules and hit "OK".
+8. Select project SDK. Select "Next".
 
-    ![Project Modules](https://raw.githubusercontent.com/DBCG/cql_engine/master/cql-engine/src/main/resources/img/intellij-import-gradle-data.png)
+    ![Maven Project Import](https://raw.githubusercontent.com/DBCG/cql_engine/master/cql-engine/src/main/resources/img/intellij-project-sdk.png)
 
-9. The project should now be imported! Have fun!
+9. Select "Finish".
+
+    ![Import Finish](https://raw.githubusercontent.com/DBCG/cql_engine/master/cql-engine/src/main/resources/img/intellij-import-maven-finish.png)
+
+10. IntelliJ will now build the cql_engine project info.
+
+11. The project should now be imported! Have fun!
 
     ![Imported Project](https://raw.githubusercontent.com/DBCG/cql_engine/master/cql-engine/src/main/resources/img/intellij-cql-engine-project.png)
