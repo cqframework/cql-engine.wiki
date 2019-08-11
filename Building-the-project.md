@@ -11,7 +11,7 @@ This page is provided as a resource to help build the cql-engine project. Additi
 
 3. Build the project:
 
-   `$ mvn install clean`
+   `$ mvn clean install`
 
 If the build is successful, you will see something like the following:
 
